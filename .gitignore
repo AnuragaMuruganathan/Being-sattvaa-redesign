@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.vercel/
+qa/
+audit/
+*.log
+.env*
+original-*
+content-*.txt
+logo-original.png
+logo-white-original.png
+faunaone.css
+source-assets/

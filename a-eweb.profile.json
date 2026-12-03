@@ -1,0 +1,54 @@
+{
+  "site": "beingsattvaa",
+  "originalUrl": "https://beingsattvaa.com.sg/",
+  "originalDomain": "beingsattvaa.com.sg",
+  "siteType": "single-page",
+  "industry": "wellness-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Fauna One",
+    "allowed": ["Fauna One"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#5D4638", "#D8C514"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 48,
+    "maxFooterVh": 0.32,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#46 Tactile / Textural"],
+    "layout": ["#63 Split-Screen", "#62 Asymmetric Grid"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "No section eyebrows, slideshow numbers, playback controls, or decorative spacing.",
+    "Use original assets only, locally resized and compressed; Next image optimization service disabled."
+  ]
+}

@@ -1,0 +1,9 @@
+qa/
+audit/
+source-assets/
+original-*
+content-*.txt
+logo-original.png
+logo-white-original.png
+faunaone.css
+preview-check.html

@@ -1,0 +1,18 @@
+{
+  "site": "beingsattvaa",
+  "industry": "wellness-retreat",
+  "style": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#46 Tactile / Textural"],
+    "layout": ["#63 Split-Screen", "#62 Asymmetric Grid"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["Fauna One"],
+  "palette": ["#5D4638", "#D8C514", "#F4F0E8"],
+  "hero": "full-bleed rainforest pool slideshow with a compact cocoa title panel anchored within the hero flow",
+  "sections": ["cinematic hero", "offset garden introduction", "interactive villa gallery", "retreat package editorial cards", "restaurant triptych", "healing treatment split", "experiences image ribbon", "asymmetric gallery", "contact and directions", "compact footer"],
+  "motifs": ["soft circular sun disc from the logo dot", "warm paper texture and rounded image corners"],
+  "components": ["HeroSlideshow", "StayExplorer", "RetreatCards", "GalleryGrid", "ContactPanel"],
+  "header": "sticky warm ivory, colour logo left, compact navigation right",
+  "footer": "single compact cocoa band with aligned contact and navigation"
+}
